@@ -1,8 +1,8 @@
 # Changelog / 변경 이력
 
-현재 **Android 0.9.25 · Windows 0.9.6**
+현재 **Android 0.9.27 · Windows 0.9.7 · macOS 0.4.1**
 
-[최신 다운로드](https://github.com/SFFworks/PC-dashboard/releases/tag/v0.9.25) · [설치 안내](README.md)
+[최신 다운로드](https://github.com/SFFworks/PC-dashboard/releases/tag/v0.9.27) · [설치 안내](README.md)
 
 ## 이력 안내
 
@@ -15,8 +15,8 @@
 
 | 구성 | 버전 | 비고 |
 |---|---|---|
-| Android 대시보드 | 0.9.25 | 프론트·터미널 공용 |
-| Windows 프로그램 | 0.9.6 | ZIP 전체 압축 해제 후 Setup.exe 실행 |
+| Android 대시보드 | 0.9.27 | 프론트·터미널 공용 |
+| Windows 프로그램 | 0.9.7 | ZIP 전체 압축 해제 후 Setup.exe 실행 |
 | 프린터 서비스 | 1.5 (통합) | 호환 터미널 인쇄용 별도 APK |
 
 ## 배포 자료 보완 — 앱 버전 변경 없음
@@ -30,6 +30,13 @@
 # Android 변경 이력
 
 최신 버전부터 정리했습니다. 각 항목은 당시 버전에서 변경된 내용입니다.
+
+## Android 0.9.27 / Windows 0.9.7 / macOS 0.4.1
+
+- Android 상단에 연결된 컴퓨터 이름을 표시합니다.
+- Windows와 Android 사이의 Tailscale HTTPS 수동 페어링을 추가했습니다. 실제 다른 네트워크에서의 연결은 추가 검증을 받고 있습니다.
+- Mac Apple Silicon 에이전트에 앱 실행, 시스템 음량과 마이크, 출력 전환, Spotify, CPU/GPU 사용률과 온도를 추가했습니다.
+- 맥 앱 창에서 연결, 바로가기, 아이콘, 오디오를 설정할 수 있으며 로그인 실행과 메뉴 막대를 지원합니다.
 
 ## Android 0.9.25 — 음량 아이콘 중앙 정렬
 
@@ -409,3 +416,4 @@
 - 센서는 하드웨어·드라이버·권한에 따라, 음악·커버·재생 위치 변경은 플레이어 지원에 따라 달라집니다.
 - Windows 자동 실행은 사용자 로그인 후 트레이 실행입니다. Android는 앱 실행 후 PC에 재연결하는 방식입니다.
 - 인쇄는 호환 터미널과 별도 프린터 서비스가 필요합니다. 서비스 APK는 Releases에 첨부되어 있습니다.
+

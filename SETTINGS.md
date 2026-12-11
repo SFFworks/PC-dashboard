@@ -119,3 +119,9 @@ Android에서는 표시 방식·순서·숨김을, **PC 프로그램 → 앱 버
 - 앱별 음량·커버 재시도·상세 PC 티켓까지 사용하려면 현재 배포된 PC 0.9.6을 권장합니다.
 - 앱 실행 후 저장한 PC로 재연결합니다. Android 부팅 직후 앱을 자동으로 여는 키오스크 기능은 제공하지 않습니다.
 - 해결되지 않으면 PC 연결의 진단을 확인하고 [Issues](https://github.com/SFFworks/PC-dashboard/issues)에 기기·OS·앱 버전과 재현 순서를 남겨주세요. API 토큰은 가려주세요.
+
+
+## Mac 및 Windows Tailscale 연결
+
+Mac 앱, Android·Windows 최신 설치 파일과 Tailscale 연결 절차는 [v0.9.27 릴리스](https://github.com/SFFworks/PC-dashboard/releases/tag/v0.9.27)에 정리되어 있습니다.
+
